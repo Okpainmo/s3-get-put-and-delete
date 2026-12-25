@@ -15,8 +15,8 @@
     "sharp": "^0.30.6"
   },
   "scripts": {
-    "start": "node init && node server.js",
-    "dev": "node init && npx nodemon server.js"
+    "start": "node initiate && node server.js",
+    "dev": "node initiate && npx nodemon server.js"
   },
   "keywords": [],
   "author": "",
