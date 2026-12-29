@@ -3,8 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build",
+    "dev": "node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
